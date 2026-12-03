@@ -1,0 +1,12 @@
+rental-mobil-app/        <-- Folder utama
+├── pom.xml              <-- Taruh file ini di sini (sejajar dengan src)
+└── src/
+    └── main/
+        └── java/
+            └── com/
+                └── rentalmobil/
+                    ├── model/
+                    ├── strategy/
+                    ├── config/
+                    ├── service/
+                    └── test/
